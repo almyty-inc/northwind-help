@@ -1,0 +1,10 @@
+{
+  "currency": "GBP",
+  "pricesExclude": "VAT",
+  "paymentTerms": "Net 30 days from invoice for approved trade accounts.",
+  "tradePricing": "The trade price tiers on each product are the list price for trade customers. Use the tier that matches the quantity on the order line.",
+  "discounts": "Anything below the tier price is a discount and needs a Northwind sales manager's approval before it goes into a quote. Managers usually agree up to 5% on an order over 3,000 GBP; more than that is rare.",
+  "quoteValidity": "Quotes are valid for 14 days.",
+  "returns": "Unsold trade stock can be returned within 60 days for credit, minus 10% restocking (see also KB-150 for consumer returns).",
+  "warranty": "2 years from delivery to the end customer, see KB-160."
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "sku": "NW-BREW2-BLK",
+    "name": "Brew 2 grinder, black",
+    "retailPriceGBP": 149.0,
+    "availableNow": 166
+  },
+  {
+    "sku": "NW-BREW2PRO-BLK",
+    "name": "Brew 2 Pro grinder, black",
+    "retailPriceGBP": 229.0,
+    "availableNow": 134
+  },
+  {
+    "sku": "NW-BURR40",
+    "name": "40 mm conical burr set (spare)",
+    "retailPriceGBP": 29.0,
+    "availableNow": 730
+  }
+]

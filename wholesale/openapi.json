@@ -1,0 +1,109 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Northwind Wholesale",
+    "version": "1.0.0",
+    "description": "Trade catalog for retailers who stock Northwind grinders: products, trade price tiers, stock by warehouse, inbound stock, delivery lanes and trade terms. Northwind is a fictional shop; this is a static demo API."
+  },
+  "servers": [
+    {
+      "url": "https://almyty-inc.github.io/northwind-help/wholesale"
+    }
+  ],
+  "paths": {
+    "/products.json": {
+      "get": {
+        "operationId": "listProducts",
+        "summary": "List trade products",
+        "description": "Every product a retailer can order, with its SKU, retail price and the units available now across all warehouses.",
+        "responses": {
+          "200": {
+            "description": "Products",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/products/{sku}.json": {
+      "get": {
+        "operationId": "getProduct",
+        "summary": "Get one product with trade prices and stock",
+        "description": "Trade price tiers by quantity, stock available now in each warehouse, and confirmed inbound stock with the date it can ship.",
+        "parameters": [
+          {
+            "name": "sku",
+            "in": "path",
+            "required": true,
+            "description": "Product SKU from listProducts, e.g. NW-BREW2-BLK",
+            "schema": {
+              "type": "string",
+              "example": "NW-BREW2-BLK"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The product",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No product with that SKU"
+          }
+        }
+      }
+    },
+    "/delivery.json": {
+      "get": {
+        "operationId": "getDeliveryOptions",
+        "summary": "Warehouses, delivery lanes and closed days",
+        "description": "Dispatch cutoffs, working days from dispatch to delivery per lane, freight per pallet and the days nothing is dispatched or delivered.",
+        "responses": {
+          "200": {
+            "description": "Delivery options",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/terms.json": {
+      "get": {
+        "operationId": "getTradeTerms",
+        "summary": "Trade terms",
+        "description": "Payment terms, how trade prices and discounts work, quote validity, trade returns and warranty.",
+        "responses": {
+          "200": {
+            "description": "Trade terms",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "asOf": "2026-12-23",
+  "warehouses": [
+    {
+      "id": "UK-NTH",
+      "name": "Northampton, UK",
+      "dispatchCutoff": "14:00 UK time on a working day"
+    },
+    {
+      "id": "NL-TLB",
+      "name": "Tilburg, Netherlands",
+      "dispatchCutoff": "12:00 CET on a working day"
+    }
+  ],
+  "lanes": [
+    {
+      "from": "UK-NTH",
+      "to": "GB",
+      "mode": "pallet",
+      "workingDaysAfterDispatch": 1,
+      "freightPerPalletGBP": 45.0,
+      "freeFreightOverGBP": 2500.0,
+      "note": "Next working day pallet delivery to a UK store with a loading bay or tail lift."
+    },
+    {
+      "from": "NL-TLB",
+      "to": "GB",
+      "mode": "pallet",
+      "workingDaysAfterDispatch": 4,
+      "freightPerPalletGBP": 120.0,
+      "freeFreightOverGBP": null,
+      "note": "Delivered duty paid: customs clearance and UK import duty are on Northwind."
+    },
+    {
+      "from": "NL-TLB",
+      "to": "EU",
+      "mode": "pallet",
+      "workingDaysAfterDispatch": 2,
+      "freightPerPalletGBP": 60.0,
+      "freeFreightOverGBP": 2500.0,
+      "note": ""
+    }
+  ],
+  "noDispatchOrDelivery": [
+    "2026-12-25",
+    "2026-12-28",
+    "2027-01-01",
+    "weekends"
+  ],
+  "notes": "A working day is Monday to Friday, not a UK bank holiday. Mixed pallets are fine."
+}

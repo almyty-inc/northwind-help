@@ -1,0 +1,42 @@
+{
+  "sku": "NW-BREW2-BLK",
+  "name": "Brew 2 grinder, black",
+  "retailPriceGBP": 149.0,
+  "unitsPerCarton": 4,
+  "unitsPerPallet": 48,
+  "tradePriceGBP": [
+    {
+      "minQty": 1,
+      "maxQty": 11,
+      "unitPrice": 104.0
+    },
+    {
+      "minQty": 12,
+      "maxQty": 47,
+      "unitPrice": 92.0
+    },
+    {
+      "minQty": 48,
+      "maxQty": null,
+      "unitPrice": 86.0
+    }
+  ],
+  "stock": [
+    {
+      "warehouse": "UK-NTH",
+      "available": 26
+    },
+    {
+      "warehouse": "NL-TLB",
+      "available": 140
+    }
+  ],
+  "inbound": [
+    {
+      "warehouse": "UK-NTH",
+      "quantity": 60,
+      "availableFrom": "2027-01-05",
+      "status": "confirmed, container on the water"
+    }
+  ]
+}

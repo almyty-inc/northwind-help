@@ -1,0 +1,35 @@
+{
+  "sku": "NW-BREW2PRO-BLK",
+  "name": "Brew 2 Pro grinder, black",
+  "retailPriceGBP": 229.0,
+  "unitsPerCarton": 4,
+  "unitsPerPallet": 40,
+  "tradePriceGBP": [
+    {
+      "minQty": 1,
+      "maxQty": 11,
+      "unitPrice": 160.0
+    },
+    {
+      "minQty": 12,
+      "maxQty": 47,
+      "unitPrice": 144.0
+    },
+    {
+      "minQty": 48,
+      "maxQty": null,
+      "unitPrice": 136.0
+    }
+  ],
+  "stock": [
+    {
+      "warehouse": "UK-NTH",
+      "available": 54
+    },
+    {
+      "warehouse": "NL-TLB",
+      "available": 80
+    }
+  ],
+  "inbound": []
+}

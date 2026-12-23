@@ -1,0 +1,30 @@
+{
+  "sku": "NW-BURR40",
+  "name": "40 mm conical burr set (spare)",
+  "retailPriceGBP": 29.0,
+  "unitsPerCarton": 20,
+  "unitsPerPallet": 800,
+  "tradePriceGBP": [
+    {
+      "minQty": 1,
+      "maxQty": 19,
+      "unitPrice": 19.0
+    },
+    {
+      "minQty": 20,
+      "maxQty": null,
+      "unitPrice": 16.5
+    }
+  ],
+  "stock": [
+    {
+      "warehouse": "UK-NTH",
+      "available": 310
+    },
+    {
+      "warehouse": "NL-TLB",
+      "available": 420
+    }
+  ],
+  "inbound": []
+}
